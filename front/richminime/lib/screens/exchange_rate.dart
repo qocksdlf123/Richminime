@@ -84,12 +84,13 @@ class _ExchangeRateState extends State<ExchangeRate> {
                 // color: Theme.of(context).cardColor,
               ),
               width: double.maxFinite, //가로 꽉 차게 설정
-              height: 250,
+              height: 230,
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.spaceAround,
                 children: [
                   Row(
                     mainAxisAlignment: MainAxisAlignment.center,
+                    crossAxisAlignment: CrossAxisAlignment.center,
                     children: [
                       // 이전 버튼 추가
                       Flexible(
@@ -117,10 +118,10 @@ class _ExchangeRateState extends State<ExchangeRate> {
                         fit: FlexFit.tight,
                         child: Center(
                           child: Text(
-                            '<${widget.fourER[currentIndex].name}>',
+                            '${widget.fourER[currentIndex].name} ',
                             style: const TextStyle(
                                 fontFamily: "StarDust",
-                                fontSize: 25,
+                                fontSize: 27,
                                 color: Colors.black87),
                           ),
                         ),
@@ -157,7 +158,7 @@ class _ExchangeRateState extends State<ExchangeRate> {
                         '${widget.fourER[currentIndex].index} : \n${widget.fourER[currentIndex].value} (${widget.fourER[currentIndex].unit}) ',
                         textStyle: const TextStyle(
                             fontFamily: "StarDust",
-                            fontSize: 20,
+                            fontSize: 22,
                             color: Colors.black87),
                         textAlign: TextAlign.center,
                         speed: const Duration(milliseconds: 100),
@@ -180,10 +181,10 @@ class _ExchangeRateState extends State<ExchangeRate> {
                   //   height: 10,
                   // ),
                   Text(
-                    widget.fourER[currentIndex].date!,
+                    '기준시점 : ${widget.fourER[currentIndex].date!}',
                     style: const TextStyle(
                         fontFamily: "StarDust",
-                        fontSize: 20,
+                        fontSize: 15,
                         color: Colors.black87),
                   ),
                 ],
